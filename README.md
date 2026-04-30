@@ -4,7 +4,6 @@ I am <ins>Aim</ins>, an aspiring programmer and developer based in the Philippin
 
 I've started to learn coding (again) because of my desire to learn and create new projects—ones that haven't been created before; in which can range from diverse projects.
 
-Coding languages: Python, HTML, and CSS are the languages that I'm currently studying and making small projects right now—Javascript next.
 Even if I'm only starting this journey, I strive to pursue the different languages of coding and make my own projects in the future.
 
 I will be active on GitHub more and start to upload and small projects, experiments, and stuff that I'm currently working on.
